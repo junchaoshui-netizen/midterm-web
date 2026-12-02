@@ -1,25 +1,39 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Main Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sequences and Series</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
-<body>
-    <div>
-        <button onclick="location.href='intro.html'">Intro</button>
-        <button onclick="location.href='learnPage.html'">Learning</button>
-        <button onclick="location.href='questionMenu.html'">Question Menu</button>
-    </div>
-
-    <h1>Welcome to this website. We will learn how to quickly and effectively find the numbers and the total sum within
-        a sequence.</h1>
-    <p class="subtitle">Click the buttons above to get started!</p>
-    <img src="https://payhip.com/cdn-cgi/image/format=auto,width=1500/https://pe56d.s3.amazonaws.com/o_1gqfb0gei4uh17ui2ut1ao31scg14.jpg"
-        class="banner-img">
+<body class="overview">
+    <nav>
+        <a href="mainPage.html" aria-current="page">Home</a>
+        <a href="intro.html">Intro</a>
+        <a href="learnPage.html">Learning</a>
+        <a href="questionMenu.html">Question Menu</a>
+        <a href="videos.html">Videos</a>
+        <a href="sources.html">Sources</a>
+    </nav>
+    <main>
+        <h1>Sequences and Series</h1>
+        <p>Learn to spot a number pattern, find a term, and add the terms together.</p>
+        <section class="spread">
+            <figure>
+                <img src="images/block-towers.png" alt="Four towers built from 2, 5, 8, and 11 blocks.">
+                <figcaption>Each tower has three more blocks than the last.</figcaption>
+            </figure>
+            <div>
+                <h2>What comes next?</h2>
+                <p class="math">2, 5, 8, 11, …</p>
+                <p>Imagine building one more tower. Start with the 11 blocks in the last tower and add 3 more.</p>
+                <p><strong>The next tower has 14 blocks.</strong></p>
+                <div class="page-actions">
+                    <a href="learnPage.html">Choose a lesson</a>
+                    <a href="questionMenu.html">Try a question</a>
+                </div>
+            </div>
+        </section>
+    </main>
 </body>
-
 </html>

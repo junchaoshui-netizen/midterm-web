@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Arithmetic sequence</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="practice.js" defer></script>
+</head>
+<body>
+    <nav>
+        <a href="mainPage.html">Home</a>
+        <a href="intro.html">Intro</a>
+        <a href="learnPage.html">Learning</a>
+        <a href="questionMenu.html">Question Menu</a>
+        <a href="videos.html">Videos</a>
+        <a href="sources.html">Sources</a>
+    </nav>
+    <main>
+        <h1>Q1 · Arithmetic sequence</h1>
+        <section id="q1">
+            <h2 tabindex="-1">Question 1 of 3</h2>
+            <form onsubmit="checkAnswer(this, -3); return false;">
+                <fieldset>
+                    <legend>What is the common difference in 14, 11, 8, 5, …?</legend>
+                    <label><input type="radio" name="answer" value="3" required> 3</label>
+                    <label><input type="radio" name="answer" value="-3" required> -3</label>
+                    <label><input type="radio" name="answer" value="5" required> 5</label>
+                    <label><input type="radio" name="answer" value="-5" required> -5</label>
+                </fieldset>
+                <button type="submit">Check answer</button>
+                <p role="status"></p>
+            </form>
+            <div class="help" hidden>
+                <details>
+                    <summary>Show hint</summary>
+                    <p>Subtract the first term from the second term.</p>
+                </details>
+                <details>
+                    <summary>Show step-by-step solution</summary>
+                    <ol>
+                        <li>11 − 14 = −3.</li>
+                        <li>Check the next pair. 8 − 11 = −3 as well.</li>
+                    </ol>
+                </details>
+            </div>
+            <button type="button" onclick="nextQuestion('q1', 'q2')" hidden>Next problem</button>
+        </section>
+        <section id="q2" hidden>
+            <h2 tabindex="-1">Question 2 of 3</h2>
+            <form onsubmit="checkAnswer(this, 19); return false;">
+                <fieldset>
+                    <legend>An arithmetic sequence starts at 3 and increases by 4 each time. What is its fifth term?</legend>
+                    <label><input type="radio" name="answer" value="23" required> 23</label>
+                    <label><input type="radio" name="answer" value="16" required> 16</label>
+                    <label><input type="radio" name="answer" value="19" required> 19</label>
+                    <label><input type="radio" name="answer" value="20" required> 20</label>
+                </fieldset>
+                <button type="submit">Check answer</button>
+                <p role="status"></p>
+            </form>
+            <div class="help" hidden>
+                <details>
+                    <summary>Show hint</summary>
+                    <p>Use aₙ = a₁ + (n − 1)d. Count the jumps from term 1 to term 5.</p>
+                </details>
+                <details>
+                    <summary>Show step-by-step solution</summary>
+                    <ol>
+                        <li>The first term is 3, and there are four jumps.</li>
+                        <li>Each jump adds 4, so the fifth term is 3 + 4 × 4 = 19.</li>
+                    </ol>
+                </details>
+            </div>
+            <button type="button" onclick="nextQuestion('q2', 'q3')" hidden>Next problem</button>
+        </section>
+        <section id="q3" hidden>
+            <h2 tabindex="-1">Question 3 of 3</h2>
+            <form onsubmit="checkAnswer(this, 24); return false;">
+                <fieldset>
+                    <legend>The first row in a theater has 12 seats. Each row has 2 more seats than the row before it. How many seats are in row 7?</legend>
+                    <label for="answer">Your answer (a number)</label>
+                    <input type="text" id="answer" name="answer" required>
+                </fieldset>
+                <button type="submit">Check answer</button>
+                <p role="status"></p>
+            </form>
+            <div class="help" hidden>
+                <details>
+                    <summary>Show hint</summary>
+                    <p>The first row already has 12 seats. How many increases happen before row 7?</p>
+                </details>
+                <details>
+                    <summary>Show step-by-step solution</summary>
+                    <ol>
+                        <li>From row 1 to row 7 there are 6 increases.</li>
+                        <li>Add 6 × 2 to 12 to get 24 seats.</li>
+                    </ol>
+                </details>
+            </div>
+            <button type="button" onclick="nextQuestion('q3', 'done')" hidden>Finish</button>
+        </section>
+        <section id="done" hidden>
+            <h2 tabindex="-1">Practice complete!</h2>
+            <p>You finished all three questions.</p>
+            <a href="Q1.html">Try again</a> · <a href="questionMenu.html">Choose another topic</a>
+        </section>
+        <p><a href="arithmetic.html">Review the arithmetic lesson</a></p>
+        <p><small>Practice reference: <a href="https://openstax.org/books/college-algebra/pages/9-2-arithmetic-sequences">OpenStax, College Algebra</a>.</small></p>
+    </main>
+</body>
+</html>

@@ -1,39 +1,36 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Question Menu</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
-<body>
-    <div class="top-bar">
-        <button onclick="location.href='mainPage.html'">back main page</button>
-    </div>
-
-    <div class="menu-main">
-        <div class="menu-row">
-            <span class="menu-text">Arithmetic sequence</span>
-            <button class="go-btn" onclick="location.href='Q1.html'">Go</button>
-        </div>
-
-        <div class="menu-row">
-            <span class="menu-text">Arithmetic series</span>
-            <button class="go-btn" onclick="location.href='Q2.html'">Go</button>
-        </div>
-
-        <div class="menu-row">
-            <span class="menu-text">Geometric sequence</span>
-            <button class="go-btn" onclick="location.href='Q3.html'">Go</button>
-        </div>
-
-        <div class="menu-row">
-            <span class="menu-text">Geometric series</span>
-            <button class="go-btn" onclick="location.href='Q4.html'">Go</button>
-        </div>
-    </div>
+<body class="overview">
+    <nav>
+        <a href="mainPage.html">Home</a>
+        <a href="intro.html">Intro</a>
+        <a href="learnPage.html">Learning</a>
+        <a href="questionMenu.html" aria-current="page">Question Menu</a>
+        <a href="videos.html">Videos</a>
+        <a href="sources.html">Sources</a>
+    </nav>
+    <main>
+        <h1>Question Menu</h1>
+        <p>Each set has two multiple-choice questions and one question where you type your answer.</p>
+        <section class="spread">
+            <figure>
+                <img src="images/seat-rows.png" alt="A theater with rows of 4, 6, 8, and 10 seats.">
+                <figcaption>Count one row for a term. Count all the rows for a sum.</figcaption>
+            </figure>
+            <div class="set-list">
+                <h2>Choose a practice set</h2>
+                <a href="Q1.html">Q1 · Arithmetic sequence</a>
+                <a href="Q2.html">Q2 · Arithmetic series</a>
+                <a href="Q3.html">Q3 · Geometric sequence</a>
+                <a href="Q4.html">Q4 · Geometric series</a>
+            </div>
+        </section>
+    </main>
 </body>
-
 </html>

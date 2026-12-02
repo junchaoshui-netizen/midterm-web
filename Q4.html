@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Geometric series</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="practice.js" defer></script>
+</head>
+<body>
+    <nav>
+        <a href="mainPage.html">Home</a>
+        <a href="intro.html">Intro</a>
+        <a href="learnPage.html">Learning</a>
+        <a href="questionMenu.html">Question Menu</a>
+        <a href="videos.html">Videos</a>
+        <a href="sources.html">Sources</a>
+    </nav>
+    <main>
+        <h1>Q4 · Geometric series</h1>
+        <section id="q1">
+            <h2 tabindex="-1">Question 1 of 3</h2>
+            <form onsubmit="checkAnswer(this, 80); return false;">
+                <fieldset>
+                    <legend>What is the sum of the first four terms of 2, 6, 18, 54, …?</legend>
+                    <label><input type="radio" name="answer" value="54" required> 54</label>
+                    <label><input type="radio" name="answer" value="78" required> 78</label>
+                    <label><input type="radio" name="answer" value="80" required> 80</label>
+                    <label><input type="radio" name="answer" value="162" required> 162</label>
+                </fieldset>
+                <button type="submit">Check answer</button>
+                <p role="status"></p>
+            </form>
+            <div class="help" hidden>
+                <details>
+                    <summary>Show hint</summary>
+                    <p>Add the four terms shown, including the first term.</p>
+                </details>
+                <details>
+                    <summary>Show step-by-step solution</summary>
+                    <ol>
+                        <li>2 + 6 = 8 and 18 + 54 = 72.</li>
+                        <li>8 + 72 = 80.</li>
+                    </ol>
+                </details>
+            </div>
+            <button type="button" onclick="nextQuestion('q1', 'q2')" hidden>Next problem</button>
+        </section>
+        <section id="q2" hidden>
+            <h2 tabindex="-1">Question 2 of 3</h2>
+            <form onsubmit="checkAnswer(this, 35); return false;">
+                <fieldset>
+                    <legend>A geometric series has first term 7 and common ratio 1. What is the sum of its first five terms?</legend>
+                    <label><input type="radio" name="answer" value="7" required> 7</label>
+                    <label><input type="radio" name="answer" value="35" required> 35</label>
+                    <label><input type="radio" name="answer" value="1" required> 1</label>
+                    <label><input type="radio" name="answer" value="0" required> 0</label>
+                </fieldset>
+                <button type="submit">Check answer</button>
+                <p role="status"></p>
+            </form>
+            <div class="help" hidden>
+                <details>
+                    <summary>Show hint</summary>
+                    <p>Multiplying by 1 leaves each term unchanged.</p>
+                </details>
+                <details>
+                    <summary>Show step-by-step solution</summary>
+                    <ol>
+                        <li>All five terms are 7.</li>
+                        <li>Use Sₙ = n × a₁ when r = 1. The sum is 5 × 7 = 35.</li>
+                    </ol>
+                </details>
+            </div>
+            <button type="button" onclick="nextQuestion('q2', 'q3')" hidden>Next problem</button>
+        </section>
+        <section id="q3" hidden>
+            <h2 tabindex="-1">Question 3 of 3</h2>
+            <form onsubmit="checkAnswer(this, 62); return false;">
+                <fieldset>
+                    <legend>Maya reads 32 pages on day 1 and half as many pages each day after that. How many pages does she read in the first five days altogether?</legend>
+                    <label for="answer">Your answer (a number)</label>
+                    <input type="text" id="answer" name="answer" required>
+                </fieldset>
+                <button type="submit">Check answer</button>
+                <p role="status"></p>
+            </form>
+            <div class="help" hidden>
+                <details>
+                    <summary>Show hint</summary>
+                    <p>List five terms by halving, then add them. The question asks for a total.</p>
+                </details>
+                <details>
+                    <summary>Show step-by-step solution</summary>
+                    <ol>
+                        <li>The daily page counts are 32, 16, 8, 4 and 2.</li>
+                        <li>32 + 16 + 8 + 4 + 2 = 62 pages.</li>
+                    </ol>
+                </details>
+            </div>
+            <button type="button" onclick="nextQuestion('q3', 'done')" hidden>Finish</button>
+        </section>
+        <section id="done" hidden>
+            <h2 tabindex="-1">Practice complete!</h2>
+            <p>You finished all three questions.</p>
+            <a href="Q4.html">Try again</a> · <a href="questionMenu.html">Choose another topic</a>
+        </section>
+        <p><a href="geometric.html">Review the geometric lesson</a></p>
+        <p><small>Practice reference: <a href="https://openstax.org/books/college-algebra-2e/pages/9-4-series-and-their-notations">OpenStax, College Algebra</a>.</small></p>
+    </main>
+</body>
+</html>

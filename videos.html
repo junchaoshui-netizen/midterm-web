@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Video Lessons</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="overview">
+    <nav>
+        <a href="mainPage.html">Home</a>
+        <a href="intro.html">Intro</a>
+        <a href="learnPage.html">Learning</a>
+        <a href="questionMenu.html">Question Menu</a>
+        <a href="videos.html" aria-current="page">Videos</a>
+        <a href="sources.html">Sources</a>
+    </nav>
+    <main>
+        <h1>Video Lessons</h1>
+        <p>Explore two number patterns with The Organic Chemistry Tutor.</p>
+        <div class="lesson-pair videos">
+            <section>
+                <h2>Arithmetic sequences and series</h2>
+                <a class="video-preview" href="https://www.youtube.com/watch?v=XZJdyPkCxuE" data-video="XZJdyPkCxuE" aria-label="Watch the arithmetic lesson on YouTube">
+                    <img src="images/add-three.png" alt="">
+                </a>
+                <p>Watch how the common difference helps you find a later term and add the first few terms.</p>
+                <a href="https://www.youtube.com/watch?v=XZJdyPkCxuE">Watch on YouTube</a>
+            </section>
+            <section>
+                <h2>Geometric sequences and series</h2>
+                <a class="video-preview" href="https://www.youtube.com/watch?v=zRKZ0-kOUZM" data-video="zRKZ0-kOUZM" aria-label="Watch the geometric lesson on YouTube">
+                    <img src="images/doubling.png" alt="">
+                </a>
+                <p>Focus on the common ratio and the sum of a fixed number of terms.</p>
+                <a href="https://www.youtube.com/watch?v=zRKZ0-kOUZM">Watch on YouTube</a>
+            </section>
+        </div>
+        <script>
+            if (location.protocol === "https:" || location.protocol === "http:") {
+                for (const preview of document.querySelectorAll(".video-preview")) {
+                    const player = document.createElement("iframe");
+                    player.src = "https://www.youtube-nocookie.com/embed/" + preview.dataset.video;
+                    player.title = preview.getAttribute("aria-label");
+                    player.allowFullscreen = true;
+                    player.referrerPolicy = "strict-origin-when-cross-origin";
+                    preview.replaceWith(player);
+                }
+            }
+        </script>
+    </main>
+</body>
+</html>

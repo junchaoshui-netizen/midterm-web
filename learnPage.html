@@ -1,39 +1,35 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Learning Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Learning</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
-<body>
-    <div class="top-bar">
-        <button onclick="location.href='mainPage.html'">back main page</button>
-    </div>
-
-    <div class="learn-main">
-        <div class="learn-section">
-            <h2 class="learn-title">Arithmetic sequence & series</h2>
-            <div class="learn-row">
-                <div class="formula-box">Formula: a<sub>n</sub> = a<sub>1</sub> + (n - 1)d</div>
-                <p class="learn-text">Purpose: Used to find the value of the n-th term at any specific position in an arithmetic sequence. Core Logic: By using the linear relationship between the first term (a1) and the common difference (d), it allows us to directly "jump" to and accurately calculate the target term without having to add them up step-by-step.</p>
-                <p class="learn-text">Purpose: Used to calculate the sum of the first n terms of an arithmetic series. Core Logic: Based on the principle of multiplying the average of the first and last terms by the number of terms, it transforms tedious addition into efficient multiplication to quickly find the total accumulated result.</p>
-                <div class="formula-box">Formula: S<sub>n</sub> = n/2 &middot; (a<sub>1</sub> + a<sub>n</sub>)</div>
-            </div>
+<body class="overview">
+    <nav>
+        <a href="mainPage.html">Home</a>
+        <a href="intro.html">Intro</a>
+        <a href="learnPage.html" aria-current="page">Learning</a>
+        <a href="questionMenu.html">Question Menu</a>
+        <a href="videos.html">Videos</a>
+        <a href="sources.html">Sources</a>
+    </nav>
+    <main>
+        <h1>Learning</h1>
+        <p>Choose a pattern to learn how to find a term and calculate a sum.</p>
+        <div class="lesson-pair">
+            <section>
+                <img src="images/add-three.png" alt="Four groups contain 2, 5, 8, and 11 squares. Each group gains three squares.">
+                <h2><a href="arithmetic.html">Arithmetic sequences and series</a></h2>
+                <p>Add the same amount each time. Here, each new group has 3 more squares.</p>
+            </section>
+            <section>
+                <img src="images/doubling.png" alt="Groups of 2, 4, 8, and 16 squares double in size each time.">
+                <h2><a href="geometric.html">Geometric sequences and series</a></h2>
+                <p>Multiply by the same number each time. Here, each new group has twice as many squares.</p>
+            </section>
         </div>
-
-        <div class="learn-section">
-            <h2 class="learn-title">Geometric sequence & series</h2>
-            <div class="learn-row">
-                <div class="formula-box">Formula: a<sub>n</sub> = a<sub>1</sub> &middot; r<sup>n-1</sup></div>
-                <p class="learn-text">Purpose: Used to find the value of the n-th term in a geometric sequence. Core Logic: Since each term is the previous term multiplied by the common ratio (r), this formula uses exponential powers to accurately model and predict the exact value after multiple multiplicative changes (growth or decay).</p>
-                <p class="learn-text">Purpose: Used to quickly calculate the sum of the first n terms of a geometric series. Core Logic: When values grow or shrink exponentially, manual addition becomes extremely complex. This formula uses the power relationship of the common ratio to bypass massive intermediate calculations and directly compute the exact total sum.</p>
-                <div class="formula-box">Formula: S<sub>n</sub> = a<sub>1</sub>(1 - r<sup>n</sup>) / (1 - r)</div>
-            </div>
-        </div>
-    </div>
+    </main>
 </body>
-
 </html>

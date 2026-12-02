@@ -1,24 +1,41 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Introduction</title>
     <link rel="stylesheet" href="style.css">
+    <script src="intro.js" defer></script>
 </head>
-
-<body>
-    <div>
-        <button onclick="location.href='mainPage.html'">Back to Main</button>
-    </div>
-
-    <h1 class="intro-title">What can this web do?</h1>
-    <p class="intro-text">This website can assist in learning Arithmetic & Geometric sequences and series. These are the
-        fundamental knowledge points of the precalculus course. This website will assist you in learning these knowledge
-        points through both theoretical and practical sections. It also supports interactive question answering and
-        answer explanations.</p>
-    <img src="https://tse3.mm.bing.net/th/id/OIP.saUMHdIrBHagF43FbG-tHgHaDj?r=0&pid=Api&h=220&P=0" class="banner-img">
+<body class="overview">
+    <nav>
+        <a href="mainPage.html">Home</a>
+        <a href="intro.html" aria-current="page">Intro</a>
+        <a href="learnPage.html">Learning</a>
+        <a href="questionMenu.html">Question Menu</a>
+        <a href="videos.html">Videos</a>
+        <a href="sources.html">Sources</a>
+    </nav>
+    <main>
+        <h1>Introduction</h1>
+        <p>A sequence lists the terms in order. A series adds those terms together.</p>
+        <section class="spread">
+            <figure>
+                <img src="images/term-groups.png" alt="Three groups of counters contain 2, 5, and 8 dots, for a total of 15.">
+                <figcaption>One group is one term. All three groups together make 15.</figcaption>
+            </figure>
+            <div>
+                <h2>Build the sequence</h2>
+                <p>Start with the three groups in the picture. Each new group has 3 more dots than the one before it.</p>
+                <div class="demo" aria-live="polite">
+                    <p><strong>Sequence</strong><br><span id="terms">2, 5, 8</span></p>
+                    <p><strong>Series</strong><br><span id="sum">2 + 5 + 8 = 15</span></p>
+                </div>
+                <button type="button" id="add" onclick="addTerm()">Add next term</button>
+                <button type="button" id="reset" onclick="resetTerms()" disabled>Reset</button>
+            </div>
+        </section>
+        <p><a href="learnPage.html">Go to Learning →</a></p>
+    </main>
 </body>
-
 </html>
